@@ -1,0 +1,20 @@
+spring:
+  application:
+    name: INSTRUCTOR
+  datasource:
+    url: jdbc:mysql://host.docker.internal:3306/instructor2
+    username: root
+    password: Mayank@85440
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+
+      naming:
+        physical-strategy=org:
+          hibernate:
+            boot:
+              model:
+                naming:
+                  PhysicalNamingStrategyStandardImpl:show-sql: true
+    database-platform: org.hibernate.dialect.MySQL8Dialect
